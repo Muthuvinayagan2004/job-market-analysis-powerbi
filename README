@@ -1,0 +1,33 @@
+# JOB MARKET ANALYSIS
+
+## Project Overview
+This project focuses on analyzing job market data to identify employment trends, salary patterns, industry demand, job locations, and required skills.
+
+## Tools Used
+- Microsoft Excel
+- Microsoft Power BI
+
+## Dataset
+- 742 job records
+- Data cleaning and preprocessing using Excel
+- Missing value handling and data consistency checks
+
+## Analysis Performed
+- Job opportunities by state
+- Average salary by state
+- Top 5 industries by job postings
+- Job demand by job title
+- Most demanded skills
+- Salary comparison by education level
+
+## Key Insights
+- Data Scientist was the most frequently posted job title.
+- California had the highest number of job postings.
+- Python was the most demanded skill.
+- Biotech & Pharmaceuticals had the highest number of job postings.
+
+## Dashboard
+The project includes a Power BI dashboard with six visualizations to present job market insights.
+
+## Project Files
+Refer to the uploaded ZIP file for the project files.
